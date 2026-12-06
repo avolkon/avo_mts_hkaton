@@ -1,0 +1,14 @@
+raw_files:
+  MAIN: telecom_200k.csv
+  SUPP: telecom_corpus_supplimental.csv
+column_map:
+  conversation_id: dialog_id
+  speaker: speaker
+  date_time: timestamp
+  text: text
+speaker_map:
+  client: customer
+  agent: operator
+read_csv:
+  dtype: str
+  keep_default_na: false

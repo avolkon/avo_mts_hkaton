@@ -1,0 +1,176 @@
+{
+  "train": {
+    "macro_f1": 0.9069440031633045,
+    "report": {
+      "account_access": {
+        "precision": 0.6081871345029239,
+        "recall": 1.0,
+        "f1-score": 0.7563636363636363,
+        "support": 104.0
+      },
+      "billing_dispute": {
+        "precision": 0.9069767441860465,
+        "recall": 1.0,
+        "f1-score": 0.9512195121951219,
+        "support": 39.0
+      },
+      "billing_inquiry": {
+        "precision": 0.7480916030534351,
+        "recall": 1.0,
+        "f1-score": 0.8558951965065502,
+        "support": 98.0
+      },
+      "data_connectivity": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 25.0
+      },
+      "device_setup": {
+        "precision": 0.9438202247191011,
+        "recall": 1.0,
+        "f1-score": 0.9710982658959537,
+        "support": 84.0
+      },
+      "general_inquiry": {
+        "precision": 0.993933265925177,
+        "recall": 0.7978896103896104,
+        "f1-score": 0.885186852769023,
+        "support": 1232.0
+      },
+      "network_quality": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "plan_change": {
+        "precision": 0.7222222222222222,
+        "recall": 1.0,
+        "f1-score": 0.8387096774193549,
+        "support": 91.0
+      },
+      "roaming": {
+        "precision": 0.8979591836734694,
+        "recall": 0.9850746268656716,
+        "f1-score": 0.9395017793594306,
+        "support": 134.0
+      },
+      "service_cancellation": {
+        "precision": 0.8663366336633663,
+        "recall": 0.9887005649717514,
+        "f1-score": 0.9234828496042217,
+        "support": 177.0
+      },
+      "sim_card": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "technical_support": {
+        "precision": 0.8391089108910891,
+        "recall": 0.9713467048710601,
+        "f1-score": 0.900398406374502,
+        "support": 349.0
+      },
+      "accuracy": 0.8887008040626323,
+      "macro avg": {
+        "precision": 0.855755013771756,
+        "recall": 0.9785842922581743,
+        "f1-score": 0.9069440031633045,
+        "support": 2363.0
+      },
+      "weighted avg": {
+        "precision": 0.9132064341621391,
+        "recall": 0.8887008040626323,
+        "f1-score": 0.8903605479884986,
+        "support": 2363.0
+      }
+    }
+  },
+  "val": {
+    "macro_f1": 0.6047950454930998,
+    "report": {
+      "account_access": {
+        "precision": 0.6,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.6774193548387096,
+        "support": 27.0
+      },
+      "billing_dispute": {
+        "precision": 0.16666666666666666,
+        "recall": 0.14285714285714285,
+        "f1-score": 0.15384615384615385,
+        "support": 7.0
+      },
+      "billing_inquiry": {
+        "precision": 0.5769230769230769,
+        "recall": 0.38461538461538464,
+        "f1-score": 0.46153846153846156,
+        "support": 39.0
+      },
+      "data_connectivity": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 7.0
+      },
+      "device_setup": {
+        "precision": 0.6,
+        "recall": 0.40540540540540543,
+        "f1-score": 0.4838709677419355,
+        "support": 37.0
+      },
+      "general_inquiry": {
+        "precision": 0.8523206751054853,
+        "recall": 0.8211382113821138,
+        "f1-score": 0.8364389233954451,
+        "support": 246.0
+      },
+      "plan_change": {
+        "precision": 0.5,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.625,
+        "support": 12.0
+      },
+      "roaming": {
+        "precision": 0.9111111111111111,
+        "recall": 0.7454545454545455,
+        "f1-score": 0.82,
+        "support": 55.0
+      },
+      "service_cancellation": {
+        "precision": 0.8181818181818182,
+        "recall": 0.8780487804878049,
+        "f1-score": 0.8470588235294118,
+        "support": 41.0
+      },
+      "sim_card": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "technical_support": {
+        "precision": 0.6470588235294118,
+        "recall": 0.8850574712643678,
+        "f1-score": 0.7475728155339806,
+        "support": 87.0
+      },
+      "accuracy": 0.75,
+      "macro avg": {
+        "precision": 0.6065692883197791,
+        "recall": 0.6248807320525341,
+        "f1-score": 0.6047950454930998,
+        "support": 560.0
+      },
+      "weighted avg": {
+        "precision": 0.749443278654001,
+        "recall": 0.75,
+        "f1-score": 0.7417905238133241,
+        "support": 560.0
+      }
+    }
+  }
+}

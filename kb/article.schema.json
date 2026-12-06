@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "doc_id", "title", "intent", "sub_intent", "symptoms", "steps",
+    "source", "version", "lang"
+  ],
+  "properties": {
+    "doc_id": { "type": "string", "pattern": "^KB-[0-9]{4}$" },
+    "title": { "type": "string", "minLength": 3 },
+    "intent": { "type": "string" },
+    "sub_intent": { "type": "string" },
+    "symptoms": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "preconditions": { "type": "object" },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["step_id", "text"],
+        "properties": {
+          "step_id": { "type": "string" },
+          "text": { "type": "string" }
+        }
+      }
+    },
+    "limitations": { "type": "string" },
+    "escalation": { "type": "object" },
+    "forbidden": { "type": "array", "items": { "type": "string" } },
+    "hard_negatives": { "type": "array", "items": { "type": "string" } },
+    "placeholders": { "type": "array", "items": { "type": "string" } },
+    "version": { "type": "integer" },
+    "source": { "enum": ["synthetic"] },
+    "lang": { "type": "string" },
+    "generation": { "type": "object" },
+    "review": { "type": "object" }
+  },
+  "additionalProperties": true
+}

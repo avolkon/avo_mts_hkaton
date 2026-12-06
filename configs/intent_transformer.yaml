@@ -1,0 +1,6 @@
+MODEL_NAME: distilroberta-base
+MAX_LEN: 128
+LR: 3.0e-5
+EPOCHS: 3
+BATCH_SIZE: 16
+SEEDS: [42, 43, 44]

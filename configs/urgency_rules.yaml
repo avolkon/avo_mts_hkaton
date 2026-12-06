@@ -1,0 +1,13 @@
+rules:
+  - rule_id: R1
+    pattern: "(?i)emergency|911|can'?t call"
+    action: bump_to_high
+    reason_code: safety_emergency
+  - rule_id: R2
+    pattern: "(?i)cancel.*service|terminate"
+    action: bump_to_high
+    reason_code: churn_risk
+  - rule_id: R3
+    pattern: "(?i)double charged|fraud|unauthorized"
+    action: bump_to_high
+    reason_code: billing_fraud

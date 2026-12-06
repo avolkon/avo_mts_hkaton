@@ -1,0 +1,21 @@
+{
+  "unanswerable_sub_intents": [
+    "acknowledgment",
+    "greeting",
+    "off_topic"
+  ],
+  "U": [
+    {
+      "intent": "general_inquiry",
+      "sub_intent": "greeting"
+    },
+    {
+      "intent": "general_inquiry",
+      "sub_intent": "acknowledgment"
+    },
+    {
+      "intent": "general_inquiry",
+      "sub_intent": "off_topic"
+    }
+  ]
+}
